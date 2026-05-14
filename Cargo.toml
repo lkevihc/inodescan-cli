@@ -1,0 +1,9 @@
+[package]
+name = "inodescan-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Logan Bishop"]
+description = "Recursively scans directories for hard-linked files and reports shared inodes."
+license = "MIT"
+
+[dependencies]
